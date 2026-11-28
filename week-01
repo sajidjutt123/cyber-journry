@@ -1,0 +1,6 @@
+week 1
+i have learned creating files finding data from it by searching command and then use nmap to scan ports and then also i try copy delete files command to navigate through any file fromhome and to come back to cretae new tabs to delet ezit clear tab and to make me the root admin or any specific command..
+cat(to open and see whats the inside of a file) nano(to open tedxt editor as a new file to write) grep(to search words throughout files) ls(seeing folder and files) ls-1(see all the file on directory in detail) echo(cretes file) chmod(change the command mode) rm(delete the files) mv(move the file basiclly it cretes new file to another ) cp(copy the file) >(replace everything in file)  >>(add new line) touch(cretaes file)
+cd ..(came back to home location)
+pwd (print working directory it will showthe path you are in now at current time)
+sudo (keyword to use sdmin approvals)
